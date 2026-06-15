@@ -192,11 +192,6 @@ BENIGN
 
 ---
 
-## Author
-
-Rushikesh Jadhav
-
----
 
 ## License
 
